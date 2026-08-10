@@ -15,7 +15,7 @@ The group runs two complementary projects:
 | Project | Description |
 | --- | --- |
 | **A — The Semantics of Economic Models** | Each toolkit team states formally what its model files mean, publishing a per-toolkit paper; building toward a journal special issue. [Project page](https://mmcky.github.io/sce-wg1/project-a.html) |
-| **B — A Community Library of Baseline Models** | A standardized repository of the community's baseline models in existing notation, with each toolkit's treatment documented side by side. [Project page](https://mmcky.github.io/sce-wg1/project-b.html) |
+| **B — A Community Library of Baseline Models** | A standardized repository of the community's baseline models in existing notation, with each toolkit's treatment documented side by side. [Community library](https://quantecon.github.io/community-library/) |
 
 Project B grew out of a proposal put to the CEF 2026 pre-conference; it is coordinated by Matt McKay, with QuantEcon hosting and publishing the collection.
 
@@ -50,12 +50,10 @@ You do not need to be a member to follow along: this repository and its issue tr
 
 <!--
 TODO before announcing the site:
-- Replace the placeholder address (wg1@example.org) in docs/index.html and docs/project-b.html
-  with both co-chairs' contact addresses. Correspondence is sent personally by the co-chairs;
-  no shared wg1@ address and no mailing list are being created, so the footer "Mailing list"
-  entry stays tbd. (The Project B CTA may want the coordinator's address alone rather than both.)
-- Add the Project B collection repository link once it exists — docs/project-b.html marks it
-  ⟨link to follow⟩ in the Contributing section.
+- Add both co-chairs' contact addresses to docs/index.html. The site currently has no contact
+  link at all — the only one lived on the deleted Project B page, as a placeholder address.
+  Correspondence is sent personally by the co-chairs; no shared wg1@ address and no mailing
+  list are being created, so the footer "Mailing list" entry stays tbd.
 - Add the sign-up form link when it exists, and the when2meet availability grid.
 - Finalise the Project A description (AAS).
 - Add a CODE_OF_CONDUCT.md and link it from the site footer.

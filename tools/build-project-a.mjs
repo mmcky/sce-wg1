@@ -214,7 +214,7 @@ ${article}
       <p style="margin:0; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--muted);">SCE Working Group 1 · Language and Formal Semantics</p>
       <div style="display:flex; flex-wrap:wrap; gap:12px 28px;">
         <a href="./" class="foot-link">Working group</a>
-        <a href="project-b.html" class="foot-link">Project B</a>
+        <a href="https://quantecon.github.io/community-library/" class="foot-link">Project B</a>
         <a href="https://github.com/mmcky/sce-wg1" class="foot-link">Group repository</a>
       </div>
     </footer>
